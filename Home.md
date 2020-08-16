@@ -6,6 +6,8 @@ Currently this project is developed in the format of a WordPress plugin and has 
 
 The pages of the wiki will attempt to demonstrate some common use-cases of Willow as well as documenting its syntaxes and internal workings.
 
+***
+
 All Willow tags include a matching opening and closing pair, starting and ending with a curly bracket and one other internal character, as follows:
 
 `{~ ui~hello {+ <div>Willow says {{ hello }}</div> +} ~}`
@@ -17,8 +19,6 @@ Return:
 `<div>Willow says Hello</div>`
 
 Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Willow)
-
-***
 
 ***
 
