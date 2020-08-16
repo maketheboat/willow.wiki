@@ -1,4 +1,8 @@
-All Willow tags include an opening and closing pair, starting and ending with a curly bracket and one other character, as follows:
+All Willow tags include a matching opening and closing pair, starting and ending with a curly bracket and one other internal character, as follows:
+
+
+***
+
 
 `{~ willow ~}`
 
