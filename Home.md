@@ -8,4 +8,4 @@ The pages of the wiki will attempt to demonstrate some common use-cases of Willo
 
 ***
 
-Footnote: [Q Studio's](http://qstudio.us/) normal work-flow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
+Footnote: [Q Studio's](http://qstudio.us/) normal workflow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
