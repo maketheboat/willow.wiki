@@ -2,7 +2,7 @@ Willow is a simple, logic-less, template engine built in PHP for WordPress.
 
 It has been designed to meet the needs of front-end and back-end developers by providing a small, yet powerful set of tags and tools to speed up template development and prototype iteration, and is heavily influenced by [Mustache](https://github.com/bobthecow/mustache.php/wiki).
 
-Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several functions from the platform ), but could eventually be ported to a stand-alone system.
+Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several top-level WordPress functions ), but will eventually be ported to a stand-alone system once more stable.
 
 The pages of the wiki will attempt to demonstrate some common use-cases of Willow as well as documenting its syntaxes and internal workings.
 
