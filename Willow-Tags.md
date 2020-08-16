@@ -1,14 +1,43 @@
 All Willow tags include an opening and closing pair, starting and ending with a curly bracket and one other character, as follows:
 
-* {{ variable }}
-* {~ willow ~}
-* {+ argument +}
-* {@ loop @}
-* {: scope :}
-* {% php_function %}
-* {# php_variable #}
-* {> partial <}
-* {! comment !}
+`{~ willow ~}`
+
+**Willows** are the most comment tag, along with `{{ variables }}` and are essentially functions, they accept `{+ arguments +}` and `{@ loops @}` or `[ flags ]`
+
+Example:
+
+`{~ ui~example {+
+	[a] markup = 
+		template: "<div class='col-12'>Willow is -> {{ example }}</div>"
++} ~}`
+
+Call the ui ( context ) example ( task ) method and wrap the return data in simple html: 
+
+Return:
+
+`<div class='col-12'>Willow is Cool</div>`
+
+Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
+
+***
+
+`{{ variable }}`
+
+**Variables** are "placeholders" which are replaced by the data returned from the calling method, they are usually placed inside "Willow" tags or blocks, they accept `[ flags ]` - [Learn More](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
+
+`{+ argument +}`
+
+`{@ loop @}`
+
+{: scope :}
+
+{% php_function %}
+
+{# php_variable #}
+
+{> partial <}
+
+{! comment !}
 
 The only additional tag available currently is the flag tag, which is composed of an opening and closing square bracket:
 
