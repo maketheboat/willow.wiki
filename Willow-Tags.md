@@ -2,7 +2,7 @@ All Willow tags include an opening and closing pair, starting and ending with a 
 
 `{~ willow ~}`
 
-**Willows** are the most comment tag, along with `{{ variables }}` and are essentially functions, they accept `{+ arguments +}` and `{@ loops @}` or `[ flags ]`
+**Willows** are the most commonly used tag, along with `{{ variables }}` and are essentially functions, they accept `{+ arguments +}` and `{@ loops @}` or `[ flags ]`
 
 Example:
 
