@@ -1,8 +1,10 @@
-Willow is a simple, logic-less, procedural semantic markup language
+Willow is a simple, logic-less, template engine built for WordPress.
 
-Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several functions from the platform ).
+It has been designed to meet the needs of front-end and back-end developers by providing a small, yet powerful set of tags and tools to speed up template development and prototype iteration, and is heavily influenced by [Mustache](https://github.com/bobthecow/mustache.php/wiki).
 
-This was a design decision, as WordPress is a well-used system which provides an easy use-case and data provider, but the data source for template tags can come from any context, the examples in the documentation will attempt to demonstrate this.
+Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several functions from the platform ), but could eventually be ported to a stand-alone system.
+
+The pages of the wiki will attempt to demonstrate some common use-cases of Willow as well as documenting its syntaxes and internal workings.
 
 ***
 
