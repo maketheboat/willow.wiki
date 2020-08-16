@@ -10,13 +10,13 @@ All Willow tags include a matching opening and closing pair, starting and ending
 
 Example:
 
-`{~ ui~example {+ <div>Willow is {{ example }}</div> +} ~}`
+`{~ ui~hello {+ <div>Willow says {{ hello }}</div> +} ~}`
 
-This tag call tries to find the **ui** ( context ) **example** ( task ) method ( ui::example() ) and wrap the return data in simple html: 
+This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( ui::hello() ) and wrap the return data in simple html: 
 
 Return:
 
-`<div>Willow is Flexible</div>`
+`<div>Willow says Hello</div>`
 
 Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Willow)
 
@@ -28,13 +28,13 @@ Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Will
 
 Example:
 
-`{~ ui~unescaped {+ <div>Willow {{ [e] unescaped }} Oak</div> +} ~}`
+`{~ ui~hello {+ <div>Willow says {{ [e] unescaped }}</div> +} ~}`
 
-This tag call tries to find the **ui** ( context ) **unescaped** ( task ) method ( ui::unescaped() ) and apply `htmlentities()` escaping via the [e] flag to the variable data: 
+This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( ui::hello() ) and apply `htmlentities()` escaping via the [e] flag to the variable data: 
 
 Return:
 
-`<div>Willow Isn&#039;t Oak</div>`
+`<div>Willow says Isn&#039;t is a nice day</div>`
 
 Read more about [Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-Variable)
 
