@@ -11,7 +11,7 @@ Example:
 		template: "<div class='col-12'>Willow is -> {{ example }}</div>"
 +} ~}`
 
-Call the ui ( context ) example ( task ) method and wrap the return data in simple html: 
+Call the **ui** ( context ) **example** ( task ) method ( ui::example() ) and wrap the return data in simple html: 
 
 Return:
 
