@@ -6,7 +6,7 @@ All Willow tags include an opening and closing pair, starting and ending with a 
 
 Example:
 
-`{~ ui~example {+ <div class='col-12'>Willow is -> {{ example }}</div> +} ~}`
+`{~ ui~example {+ <div class='col-12'>Willow is {{ example }}</div> +} ~}`
 
 Call the **ui** ( context ) **example** ( task ) method ( ui::example() ) and wrap the return data in simple html: 
 
