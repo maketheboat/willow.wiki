@@ -8,14 +8,6 @@ The pages of the wiki will attempt to demonstrate some common use-cases of Willo
 
 All Willow tags include a matching opening and closing pair, starting and ending with a curly bracket and one other internal character, as follows:
 
-
-***
-
-
-`{~ willow ~}`
-
-**Willows** are the most commonly used tag, along with `{{ variables }}` and are essentially functions, they accept `{+ arguments +}` and `{@ loops @}` or `[ flags ]`
-
 Example:
 
 `{~ ui~hello {+ <div>Willow says {{ hello }}</div> +} ~}`
