@@ -18,7 +18,7 @@ To use willow templates in your project, you will need to install this plugin, t
 
 The pages of the wiki will attempt to demonstrate some common use-cases of Willow as well as documenting its syntaxes and internal workings.
 
-***
+## Hello Willow
 
 All Willow tags include a matching opening and closing pair, starting and ending with a curly bracket and one other internal character, as follows:
 
@@ -36,6 +36,6 @@ Return:
 
 Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Willow)
 
-***
+## Notes
 
-Footnote: [Q Studio's](http://qstudio.us/) normal workflow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
+[Q Studio's](http://qstudio.us/) normal workflow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
