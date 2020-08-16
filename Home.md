@@ -14,7 +14,7 @@ It has been designed to meet the needs of front-end and back-end developers by p
 
 Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several top-level WordPress functions ), but will eventually be ported to a stand-alone system once more stable.
 
-In order to use willow templates, you will need to create a [template file](https://github.com/qstudio/q-willow/wiki/Template-File) with a .willow extension - for example test.willow - and select this template via the WordPress editor.
+In order to use willow templates, you will need to create a [template file](https://github.com/qstudio/q-willow/wiki/Template-File) with a .willow extension - for example `test.willow` - and select this template via the WordPress editor.
 
 The pages of the wiki will attempt to demonstrate some common use-cases of Willow as well as documenting its syntaxes and internal workings.
 
