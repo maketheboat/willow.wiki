@@ -8,6 +8,7 @@ It has been designed to meet the needs of front-end and back-end developers by p
 * Logic-less templates ensure clean separation of concerns, all logic lives in controllers
 * Limited access to PHP functions and variables provides better UI development experience
 * Portable and re-usable features via [array and file](https://github.com/qstudio/q-willow/wiki/Configuration) configuration
+* Built-in support for WordPress, Advanced Custom Fields and totally compatible with other themes and plugins
 
 ## Written in PHP with WordPress as a dependency
 
