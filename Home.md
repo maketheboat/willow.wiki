@@ -6,7 +6,7 @@ It has been designed to meet the needs of front-end and back-end developers by p
 
 * Small tag library is easy to learn, use and control
 * Logic-less templates ensure clean separation of concerns, all logic lives in controllers
-* Limited access to PHP functions and variables to provide safer UI development experience
+* Limited access to PHP functions and variables provides better UI development experience
 * Portable and re-usable features via array and [file configuration](https://github.com/qstudio/q-willow/wiki/File-Structure)
 
 ## Written in PHP with WordPress as a dependency
