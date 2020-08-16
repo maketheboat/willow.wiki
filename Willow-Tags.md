@@ -15,7 +15,7 @@ Call the **ui** ( context ) **example** ( task ) method ( ui::example() ) and wr
 
 Return:
 
-`<div class='col-12'>Willow is Cool</div>`
+`<div class='col-12'>Willow is Flexible</div>`
 
 Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
 
