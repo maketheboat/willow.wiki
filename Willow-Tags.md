@@ -18,7 +18,7 @@ Return:
 
 `<div>Willow is Flexible</div>`
 
-Read more about [Variable Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Willow)
+Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Willow)
 
 ***
 
@@ -36,7 +36,7 @@ Return:
 
 `<div>Willow Isn&#039;t Oak</div>`
 
-Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
+Read more about [Variable Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
 
 `{+ argument +}`
 
