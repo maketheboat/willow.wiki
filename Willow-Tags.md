@@ -6,13 +6,13 @@ All Willow tags include an opening and closing pair, starting and ending with a 
 
 Example:
 
-`{~ ui~example {+ <div class='col-12'>Willow is {{ example }}</div> +} ~}`
+`{~ ui~example {+ <div>Willow is {{ example }}</div> +} ~}`
 
-Call the **ui** ( context ) **example** ( task ) method ( ui::example() ) and wrap the return data in simple html: 
+This tag call tries to find the **ui** ( context ) **example** ( task ) method ( ui::example() ) and wrap the return data in simple html: 
 
 Return:
 
-`<div class='col-12'>Willow is Flexible</div>`
+`<div>Willow is Flexible</div>`
 
 Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
 
@@ -20,7 +20,19 @@ Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Ta
 
 `{{ variable }}`
 
-**Variables** are "placeholders" which are replaced by the data returned from the calling method, they are usually placed inside "Willow" tags or blocks, they accept `[ flags ]` - [Learn More](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
+**Variables** are "placeholders" which are replaced by the data returned from the calling method, they are usually placed inside "Willow" tags or blocks, they accept `[ flags ]`
+
+Example:
+
+`{~ ui~unescaped {+ <div>Willow {{ [e] unescaped }} Oak</div> +} ~}`
+
+This tag call tries to find the **ui** ( context ) **unescaped** ( task ) method ( ui::unescaped() ) and apply `htmlentities()` escaping via the [e] flag to the variable data: 
+
+Return:
+
+`<div>Willow Isn&#039;t Oak</div>`
+
+Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags-Variable)
 
 `{+ argument +}`
 
