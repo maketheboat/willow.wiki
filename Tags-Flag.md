@@ -18,7 +18,12 @@ Currently, Willow only supports 4 flags, which are identified by placing a singl
 
 ### Combine both above filters:
 ```
-{~ ui~example {+ <div>{{ [es] needs-escaping }}</div> +} ~}
+{~ ui~example {+ <div>{{ [es] needs-escaping-and-stripping }}</div> +} ~}
+```
+
+### Escape entire willow response - this will include any markup:
+```
+{~ [e] ui~escape {+ <div>{{ variable }}</div> +} ~}
 ```
 
 ### Buffer calling function
