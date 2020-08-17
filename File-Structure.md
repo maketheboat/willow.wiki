@@ -1,8 +1,6 @@
 The location and structure of certain files are very important to how Willow works, so understand the lookup process is equally important.
 
-
-
-
+@todo...
 
 ### Extending lookup locations
 
