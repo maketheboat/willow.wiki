@@ -1,4 +1,4 @@
-Technically, flags are not tags, they are special commands which affect how the data is retrieved, formatted and displayed - essentially they are filters.
+Technically, flags are not tags, they are special commands which affect how the data is retrieved, formatted and displayed.
 
 Currently, Willow only supports 4 flags:
 
