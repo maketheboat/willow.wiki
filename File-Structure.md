@@ -22,7 +22,7 @@ When a template calls a willow - for example `{~ post~title ~}` Willow will look
 * `wp-content/plugin/q-willow/library/view/context/post/post.php`
 * `wp-content/plugin/q-willow/library/view/context/global.php`
 
-Each time a file is successfully found, it's data is gathered and merged into a single data array
+Each time a file is successfully found, its data is gathered and merged into a single data array
 
 _There are additional lookup options and checks not listed above, but this gives a good general idea of the order and process_
 
