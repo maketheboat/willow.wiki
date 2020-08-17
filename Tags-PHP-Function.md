@@ -46,4 +46,4 @@ Call the WordPress get_the_title() function, passing an integer value:
 
 ### Notes
 
-* Willows are designed to replace PHP functions, but this is not realistic in all use-cases, however, we should attempt to move all logical aspects of data collection, validation and sorting into clean context->task class::methods and only use template files to render and format data. 
+* Willows are designed to supplement PHP functions, it is not realistic to replace them in all use-cases, however, we should attempt to move all logical aspects of data collection, validation and sorting into clean context->task class::methods and only use template files to render and format data. 
