@@ -4,6 +4,30 @@ Data is gathered greedily, but merged logically - Willow out-of-the-box will sea
 
 ### Naming Conventions
 
+When a template calls a willow - for example `{~ post~title ~}` Willow will look for configuration settings in the following locations, in the following order:
+
+* `wp-content/theme/child/library/view/context/child/post/post~title.php`
+* `wp-content/theme/child/library/view/context/child/post/post.php`
+* `wp-content/theme/child/library/view/context/global.php`
+* `wp-content/theme/child/library/view/context/parent/post/post~title.php`
+* `wp-content/theme/child/library/view/context/parent/post/post.php`
+* `wp-content/theme/child/library/view/context/global.php`
+* `wp-content/plugin/EXTENDED_PLUGIN/library/view/context/post/post~title.php`
+* `wp-content/plugin/EXTENDED_PLUGIN/library/view/context/post/post.php`
+* `wp-content/plugin/EXTENDED_PLUGIN/library/view/context/global.php`
+* `wp-content/plugin/Q/library/view/context/post/post~title.php`
+* `wp-content/plugin/Q/library/view/context/post/post.php`
+* `wp-content/plugin/Q/library/view/context/global.php`
+* `wp-content/plugin/q-willow/library/view/context/post/post~title.php`
+* `wp-content/plugin/q-willow/library/view/context/post/post.php`
+* `wp-content/plugin/q-willow/library/view/context/global.php`
+
+Each time a file is successfully found, it's data is gathered and merged into a single data array
+
+_There are additional lookup options and checks not listed above, but this gives a good general idea of the order and process_
+
+### Lookup Process
+
 When a template calls a willow - for example `{~ post~title ~}` - Willow will firstly read any configuration passed inside template arguments, and then try to locate any relevant configuration files - it looks in defined places, in a defined order, limiting it's search by the define `context` and `task` - in this case `post` + `title`
 
 Willow will search for configuration files globally, contextually and also based on context + task - searching defined locations in a set order:
