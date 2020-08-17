@@ -1,4 +1,4 @@
-Comments are a simple tag which accept [flags](https://github.com/qstudio/q-willow/wiki/Tags-Flag), with 3 possible use-cases, one of which could be argued as redundant.
+Comment tag also accept [flags](https://github.com/qstudio/q-willow/wiki/Tags-Flag), and have three possible use-cases.
 
 Willow Comments use the following format:
 
