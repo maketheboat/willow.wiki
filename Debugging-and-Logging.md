@@ -1,4 +1,4 @@
-WP_Debug must be set to `true` in order to write to log file and the plugin static property $debug OR an external debug control must be set to true + debugging is controlled either on a context, context + task level or directly via template config->debug = true setting
+The [WP_Debug](https://codex.wordpress.org/WP_DEBUG) constant must be set to `true` in the wp_config.php application in order to write to the log file and the Willow plugin static property [$debug](https://github.com/qstudio/q-willow/blob/master/q-willow.php#L55) OR an external debug control must be set to true + debugging is controlled either on a context, context + task level or directly via template config->debug = true setting
 
 Willow has its own dedicated debug file, called `willow.log`, which is located in the root or the wp-contents directory.
 
