@@ -1,6 +1,6 @@
 Loops tags define work with [Scope tags](https://github.com/qstudio/q-willow/wiki/Tags-Scope) to define data and markup to use in foreach loops
 
-Loop tags allowed the UI developer to define and simply edit the markup that is returned from the template engine, by defining the start and end points used for data iterations.
+Loop tags allowed the UI developer to define the markup that is returned from the template engine, by defining the start and end points used for data iterations.
 
 Loop tags use the following format:
 
@@ -31,3 +31,4 @@ Here is an example, from a user system, which runs a request to Advanced Custom 
 
 * group context requires the [Q Plugin](https://github.com/qstudio/q) to automatically run ACF lookups
 * Loop tags without a scope tag will render nothing
+* Wrapping markup in double quotes will stop the argument parser from removing whitespaces, preserving markup correctly for rendering
