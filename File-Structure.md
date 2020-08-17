@@ -8,7 +8,7 @@ The location and structure of certain files are very important to how Willow wor
 
 As Willow contexts can be extended, it is also required to allow plugins to extend the configuration lookup locations, this can be achieved by adding the `lookup` parameters to the context extension callback, as shown in the following example:
 
-```
+```php
 public static function __run() {
 	
 	// check for willow ##
