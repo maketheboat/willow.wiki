@@ -18,6 +18,13 @@ The simplest way to pass configuration options to willows is via template argume
 
 The results are only rendered if the php function ( ui::example in this case ) is found, is public, returns data and the data is in the correct format - which is an array of strings or an array of strings and arrays ( only indexed arrays are accepted, keys don't need to be sequential, but in some cases this will make things simpler ) - [Read more about data collecting](https://github.com/qstudio/q-willow/wiki/Data-fetching-and-returning)
 
+Template based configuration is easier and quicker to use and takes priority over an file-based configuration, but suffers from several downsides:
+
+* It is not as portable or re-usable, as each template which re-uses the same configuration will need to include the same tag, means changes are slower and more prone to errors
+* Templates can quickly become muddled and less readable, reducing the UX of the UI developer.
+
+In many cases, configuration starts in templates and then as it grows, becomes more stable or is required on multiple templates, moved out of its inline form into file-based configuration.
+
 ## File-Based Configuration
 
 Willow loads context files, based on tags found in the current template - how these files are loaded and their contents merged forms the basis of the file-based configuration system and is important to understand.
