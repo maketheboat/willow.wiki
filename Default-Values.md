@@ -1,4 +1,4 @@
-By default, if the data returned to a willow is not in a format that can be rendered, either an array of strings or an array of strings and indexed arrays, the willow is not rendered.
+By default, if the data returned to a willow is not in a format that can be rendered, either an array of strings, integers or booleans or an array of strings, integers or booleans and indexed arrays of strings, integers or booleans, the willow is not rendered.
 
 However, it is possible to stipulate default data to render, either globally, or on a per-field basis, by passing the `default` value in template configuration, here is an example:
 
