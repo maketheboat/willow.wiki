@@ -63,7 +63,7 @@ The Group context can still be extended like any other context.
 
 ### Partial
 
-[Partials](https://github.com/qstudio/q-willow/wiki/Tags-Partial) are simply re-usable collections of html, such as a button or a call to action, they cannot contain other tags and are not parsed by Willow before being rendered.
+[Partials](https://github.com/qstudio/q-willow/wiki/Tags-Partial) are simply re-usable collections of html, JS or text, such as a button or a call to action, they cannot contain other Willow tags and are not parsed by Willow before being rendered.
 
 Partials are stored as text files with a .willow extension - here is an example from one of our Q Themes:
 
