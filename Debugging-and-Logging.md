@@ -31,6 +31,20 @@ This is also possible from a plugin, if it has been registered correctly with Wi
 
 ### Enable Context Debugging
 
+As with global configuration, each context can also have a configuration file to define context level settings, this can be placed in the same location as the global.js, but named according to the context - some examples are:
+
+* `ui.php` control how ui context->tasks behave
+* `post.php` define settings for post tasks
+* `extension~search.php` control settings for a specific task within the extension context
+
+In theory, all configuration could sit with one single, large, configuration file, but this quickly becomes unmanageable and less portable - so Willow both allows and encourages the creation of global, context and context+task specific files.
+
+Within any of the configuration files listed above we can place any or all of the configuration options from global.php, re-defining the settings we need at a more granular level.
+
+**Note** the naming convention of the files follows exactly the template usage - see this example:
+
+`{~ extension~search ~}` would load it's configuration from `extension~search.php` - with all the logic of fallbacks, priority and configuration merging taken into account.
+
 ### Enable Debugging per Willow
 
 In the following example, we are enabling debugging for the called Willow:
