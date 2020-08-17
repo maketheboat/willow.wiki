@@ -38,22 +38,56 @@ Return:
 
 Read more about [Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-Variable)
 
+***
+
 `{+ argument +}`
+
+Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
+
+***
 
 `{@ loop @}`
 
-{: scope :}
+Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
 
-{% php_function %}
+***
 
-{# php_variable #}
+`{: scope :}`
 
-{> partial <}
+Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
 
-{! comment !}
+***
+
+`{% php_function %}`
+
+Read more about [PHP Function Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Function)
+
+***
+
+`{# php_variable #}`
+
+Read more about [PHP Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Variable)
+
+***
+
+`{> partial <}`
+
+Read more about [Partial Tags](https://github.com/qstudio/q-willow/wiki/Tags-Partial)
+
+***
+
+`{! comment !}`
+
+Read more about [Comment Tags](https://github.com/qstudio/q-willow/wiki/Tags-Comment)
+
+***
 
 The only additional tag available currently is the flag tag, which is composed of an opening and closing square bracket:
 
-[ flag ]
+`[ flag ]`
 
 Flags are placed within other Willow tags to control the format and usage of returned data.
+
+Read more about [Flag Tags](https://github.com/qstudio/q-willow/wiki/Tags-Flag)
+
+***
