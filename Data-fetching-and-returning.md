@@ -163,10 +163,9 @@ configuration sits in its own file at `library/view/context/parent/group/group~f
 
 The Willow is called from the template using:
 
-`{~ group~frontpage_work ~}
+`{~ group~frontpage_work ~}`
 
-One of the fields defined in the field group is called `frontpage_work_top` and is defined as a `Post Object` - the data formatter in Q has converted the 
-returned Object into a dot notated array, with each field value available at `frontpage_work_top.post_excerpt` or `frontpage_work_top.post_title` - these can then be used directly as Willow variables - such as `{{ frontpage_work_top.post_excerpt }}`
+One of the fields defined in the field group is named `frontpage_work_top` and is defined as a `Post Object` type - the data formatter in Q has converted the returned Object into a dot notated array, with each field value available at `frontpage_work_top.post_excerpt` or `frontpage_work_top.post_title` - these can then be used directly as Willow variables - such as `{{ frontpage_work_top.post_excerpt }}`
 
 ### Context Extension
 
