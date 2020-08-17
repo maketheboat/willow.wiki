@@ -41,6 +41,10 @@ WordPress actions might return data, such as loading assets, Willow allow this b
 
 Partials are stored as text files with a .willow extension - here is an example from one of our Q Themes:
 
+```
+{> search_trigger <}
+```
+
 library/view/context/parent/partial/**partial~search_trigger.willow**
 
 ```html
@@ -64,7 +68,7 @@ library/view/context/parent/partial/**partial~search_trigger.willow**
 
 ```
 
-The location of the file is important due to how the configuration lookups work - [read more](/) 
+_The location of the file is important due to how the configuration lookups work - [read more](/)_ 
 
 ### Context Extension
 
