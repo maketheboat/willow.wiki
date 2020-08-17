@@ -6,7 +6,16 @@ Data is gathered greedily, but merged logically - Willow out-of-the-box will sea
 
 ### Parent / Child
 
-By default, 
+By default, child theme data is loaded over parent, following the standard priority of both Willow and WordPress - however, it is also possible to carry both child and parent theme data inside the parent theme ( useful in cases where the parent theme acts as a reusable template ) by adding the following file structure to the parent theme:
+
+_base directory_ `library/view/`
+
+* parent
+    * post.willow
+* child
+    * post.willow
+
+This set-up may not work for many, nor make sense to all, but used correctly, it allows parent themes to define settings for child themes, which "might" one day move to the child theme itself...
 
 ### Extending lookup locations
 
