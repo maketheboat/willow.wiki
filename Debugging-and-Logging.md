@@ -18,7 +18,7 @@ return [ 'global' 			=> [
 		// ALL context debugging ##
 		'debug'				=> false,
 
-		// return stratergy
+		// return strategy
 		'return'       	 	        => 'echo'
 
 	],
