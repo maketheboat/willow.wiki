@@ -12,14 +12,14 @@ return [ 'global' 			=> [
 
 	'config'				=> [
 		
-		// run context->task ##
+		// run ALL contexts ##
 		'run' 				=> true,
 		
-		// context->task debugging ##
+		// ALL context debugging ##
 		'debug'				=> false,
 
-		// by default, willow should echo values
-		'return'       	 	=> 'echo'
+		// return stratergy
+		'return'       	 	        => 'echo'
 
 	],
 
