@@ -10,9 +10,9 @@ Willow will try to locate and return data from the user::member_connections clas
 
 Here are 3 possible variants of the passed configation:
 
-* config->default = one: "<p class='ml-3'>No members here, yet...</p>"
-* config->default = one: "<p class='ml-3'>No members here, yet...</p>" & two: "<p class='ml-3'>Oops, sorry</p>"
-* config->default = all: "<p class='ml-3'>No members here, yet...</p>"
+* ```config->default = one: "<p class='ml-3'>No members here, yet...</p>"```
+* ```config->default = one: "<p class='ml-3'>No members here, yet...</p>" & two: "<p class='ml-3'>Oops, sorry</p>"```
+* ```config->default = all: "<p class='ml-3'>No members here, yet...</p>"```
 
 The first example above replaces the key "one" in the returned data array - if it exists and is empty - with the default value.
 The second example above replaces the keys "one" and "two" in the returned data array - if they exists and are empty - with the default value.
