@@ -93,4 +93,6 @@ The filters that load configuration are located in "library/core/config.php" and
 	}
 , 1000, 1 );
 ```
+If there are multiple context~task files, for example a `context/global.php` in Willow and also one in the child theme - then both files are loaded and the values are merged, with the later loaded ( in this case, higher priority - Child ) values being taken over the first loaded values - so if Willow defines debugging as `false`, but the same value is set to `true` in the child configuration file, then the child value will be used.
+
 In order to understand the finer details of how load priority works, it would make sense to study the [file](https://github.com/qstudio/q-willow/blob/master/library/core/config.php) directly.
