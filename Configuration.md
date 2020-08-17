@@ -1,7 +1,7 @@
 # Willow was designed to meet several specific developmental needs - the key aims are:
 
 * Simplify process for UI developers who are not comfortable moving between PHP and html, by shifting all logic away from templates
-* Provide global and granular control over display and format of data using template and [file-based configuration]((#-file-based-configuration)) options
+* Provide global and granular control over display and format of data using template and [file-based configuration](#-file-based-configuration) options
 
 # Template Configuration
 
