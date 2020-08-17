@@ -33,7 +33,7 @@ Actions are also required to load in assets or to hook callbacks, as such they a
 {~ action~wp_head ~}
 ```
 
-WordPress actions might return data, such as loading assets, Willow allow this behaviour by wrapping the action callback in output buffering, capturing the returned data and adding it to the template in the defined spot where the action is called.
+WordPress actions might return data, such as loading assets, Willow facilitates this behaviour by wrapping the action callback in output buffering, capturing the returned data and adding it to the template in the defined spot where the action is called.
 
 ### Group
 
