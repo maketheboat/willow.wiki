@@ -42,43 +42,43 @@ Read more about [Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-Va
 
 `{+ argument +}`
 
-Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
+Arguments allow for markup and configuration options to be passed from template calls - Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
 
 ***
 
 `{@ loop @}`
 
-Read more about [Loop Tags](https://github.com/qstudio/q-willow/wiki/Tags-Loop)
+Loops are used to iterate over returned data arrays - Read more about [Loop Tags](https://github.com/qstudio/q-willow/wiki/Tags-Loop)
 
 ***
 
 `{: scope :}`
 
-Read more about [Scope Tags](https://github.com/qstudio/q-willow/wiki/Tags-Scope)
+Scopes define the specific data array key to iterate over, inside Loop Tags - Read more about [Scope Tags](https://github.com/qstudio/q-willow/wiki/Tags-Scope)
 
 ***
 
 `{% php_function %}`
 
-Read more about [PHP Function Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Function)
+PHP Functions can be called directly from within Willow templates - Read more about [PHP Function Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Function)
 
 ***
 
 `{# php_variable #}`
 
-Read more about [PHP Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Variable)
+PHP Varaible are poorly supported, and tabled for removal - Read more about [PHP Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Variable)
 
 ***
 
 `{> partial <}`
 
-Read more about [Partial Tags](https://github.com/qstudio/q-willow/wiki/Tags-Partial)
+Partials are re-usable script blocks, which are not parsed before rendering - Read more about [Partial Tags](https://github.com/qstudio/q-willow/wiki/Tags-Partial)
 
 ***
 
 `{! comment !}`
 
-Read more about [Comment Tags](https://github.com/qstudio/q-willow/wiki/Tags-Comment)
+Comments are handy ways to leave notes to yourself or the developer from within the Willow template - Read more about [Comment Tags](https://github.com/qstudio/q-willow/wiki/Tags-Comment)
 
 ***
 
