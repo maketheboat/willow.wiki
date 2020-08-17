@@ -34,7 +34,7 @@ This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( u
 
 Return:
 
-`<div>Willow says Isn&#039;t is a nice day</div>`
+`<div>Willow says Isn&#039;t it a nice day</div>`
 
 Read more about [Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-Variable)
 
@@ -48,13 +48,13 @@ Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Ar
 
 `{@ loop @}`
 
-Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
+Read more about [Loop Tags](https://github.com/qstudio/q-willow/wiki/Tags-Loop)
 
 ***
 
 `{: scope :}`
 
-Read more about [Argument Tags](https://github.com/qstudio/q-willow/wiki/Tags-Argument)
+Read more about [Scope Tags](https://github.com/qstudio/q-willow/wiki/Tags-Scope)
 
 ***
 
