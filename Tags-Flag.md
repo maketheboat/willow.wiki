@@ -33,4 +33,4 @@ This can be useful where you cannot control the process of the function being ca
 ### Notes:
 
 * Filters are collected as data is buffered in and applied before tags are replaced with data.
-* Currently, it is not possible to extend the available filters, but this is a simple task that will be added in a future release.
+* Currently, it is not possible to extend the available filters, but this is a simple task that will be added in a future release - however, flags should be seen as a "work-around" rather than a preferred process, used to control the process and format of data where developers cannot or should not alter the called function, such as in the case of working with core WordPress functions or 3rd party plugins which echo data etc.
