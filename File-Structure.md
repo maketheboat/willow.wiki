@@ -82,4 +82,4 @@ public static function __run() {
 }
 ```
 
-In this example, we are telling Willow to also look in the path `library/view/context/` when running checks for willow configuration files.
+In this example, we are telling Willow to also look in the path `wp-content/plugin/q-user/library/view/context/` when running checks for willow configuration files.
