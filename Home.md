@@ -49,7 +49,7 @@ class ui {
 <div>Willow says Hello</div>
 ```
 
-Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Willow)
+Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags)
 
 ## Notes
 
