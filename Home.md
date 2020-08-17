@@ -8,7 +8,7 @@ Willow has been designed to meet the needs of both front-end and back-end develo
 * Logic-less templates ensure clean separation of concerns, all logic lives in controllers
 * Limited access to PHP functions and variables provides better UI development experience
 * Portable and re-usable features via [template, array and file](https://github.com/qstudio/q-willow/wiki/Configuration) configuration
-* Built-in support for WordPress, * [Advanced Custom Fields](advancedcustomfields.com), extensible and compatible with all other themes and plugins
+* Built-in support for WordPress, * [Advanced Custom Fields](advancedcustomfields.com), extensible and plays nicely with other themes and plugins
 
 ## Written in PHP with WordPress as a dependency
 
