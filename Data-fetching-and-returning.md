@@ -246,3 +246,16 @@ class ui {
 	}
 }
 ```
+
+This can be rendered from the template using 
+```
+{~ ui~hello ~}
+``` 
+
+With the configuration in a willow file located at `library/view/context/parent/ui/ui~hello.willow`
+
+```
+{@ {: data :}
+        <div class="col-12">YOU are {{ who }} and the time is {{ time }}</div>
+@}
+```
