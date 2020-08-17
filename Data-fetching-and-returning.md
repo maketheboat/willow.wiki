@@ -105,7 +105,7 @@ public static function get( $args = null ) {
 
 If not matching context/task pair is found, no data will be returned and the partial will render nothing, being removed from the template by the parser cleanup process.
 
-_The location of the partial file is important due to how the configuration lookups work - [read more](/)_ 
+_The location of the partial file is important due to how the configuration lookups work - [read more](https://github.com/qstudio/q-willow/wiki/File-Structure)_ 
 
 ### Context Extension
 
