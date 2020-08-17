@@ -1,6 +1,13 @@
 Technically, flags are not tags, they are special commands which affect how the data is retrieved, formatted and displayed - essentially they are filters.
 
-Currently, Willow only supports 4 flags, which are identified by placing a single letter, or group of single letters inside a matching pair of square brackets, the following examples show some of the possible placements and what effect they have:
+Currently, Willow only supports 4 flags:
+
+* a -> indicates that configuration is passed in an array format
+* b -> tells Willow to attempt to buffer the function response data
+* e -> tells Willow to escape either single variables or the entire Willow response data
+* s -> tells Willow to strip_tags from either a single variable or the entire Willow response data
+
+Flags are identified by placing a single letter, or group of single letters inside a matching pair of square brackets, the following examples show some of the possible placements and what effect they have:
 
 ### Escape a single property of the returned data array:
 ```
@@ -21,6 +28,15 @@ Currently, Willow only supports 4 flags, which are identified by placing a singl
 Note that escaping uses both `mb_convert_encoding` & `htmlentities` set to `ENT_QUOTES` - both use `UTF-8` encoding
 ```
 {~ [e] ui~escape {+ <div>{{ variable }}</div> +} ~}
+```
+
+### Passing configuration in a string-formatted array:
+
+```
+<div class='col-12'>Escaped Value is -> <strong>{~ ui~escaped {+
+	[a] markup = 
+		template: "{{ [e] escaped }}"
++} ~}</strong></div>
 ```
 
 ### Buffer calling function
