@@ -22,7 +22,7 @@ Currently, Willow only supports 4 flags, which are identified by placing a singl
 ```
 
 ### Escape entire willow response - this will include any markup:
-Note that escaping using both `mb_convert_encoding` & `htmlentities` set to `ENT_QUOTES` - both use `UTF-8` encoding
+Note that escaping uses both `mb_convert_encoding` & `htmlentities` set to `ENT_QUOTES` - both use `UTF-8` encoding
 ```
 {~ [e] ui~escape {+ <div>{{ variable }}</div> +} ~}
 ```
