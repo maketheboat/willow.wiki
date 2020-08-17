@@ -4,7 +4,7 @@ Partial tags are perhaps the simplest WIllow tag to understand and use, as they 
 {> partial <}
 ```
 
-Partials are simply re-usable collections of html, such as a button or a call to action, they cannot contain other tags and are not parsed by Willow before being rendered.
+Partials are simply re-usable collections of html or javascript, such as a button or a call to action, they cannot contain other tags and are not parsed by Willow before being rendered.
 
 Partials are stored as text files with a .willow extension - here is an example from one of our Q Themes:
 
