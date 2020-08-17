@@ -12,7 +12,7 @@ Willow has been designed to meet the needs of both front-end and back-end develo
 
 ## Written in PHP with WordPress as a dependency
 
-Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several top-level WordPress functions ), but will eventually be ported to a stand-alone system once more stable.
+Currently this project is developed in the format of a WordPress plugin and has WordPress as a dependency ( using several top-level WordPress functions ), but can eventually be ported to a stand-alone system once more stable and given sufficient demand.
 
 To use willow templates in your project, you will need to install this plugin, then create a [template file](https://developer.wordpress.org/themes/template-files-section/page-template-files/#creating-custom-page-templates-for-global-use) with a .willow extension - for example `test.willow` - and select this template via the WordPress editor.
 
