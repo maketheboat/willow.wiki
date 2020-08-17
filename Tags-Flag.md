@@ -33,3 +33,10 @@ This can be useful where you cannot control the process of the function being ca
 ```
 {~ [b] ui~needs_buffering {+ <div>{{ variable }}</div> +} ~}
 ```
+
+### Notes:
+
+* Filters are collected as data is buffered in and applied before tags are replaced with data.
+* Currently, it is not possible to extend the available filters, but this is a simple task that will be added in a future release.
+
+Currently, there 
