@@ -91,7 +91,7 @@ Most Willow contexts include only one task, a getter which looks for a matching 
 {~ post~title ~}
 ```
 
-This Willow will hit the `post` context and look for a task `title`, the process for that look up is:
+This Willow will hit the `post` context and look for a task `title`, the process for that look up works in the following order:
 
 1.  Check for a registered extension, with a class `post` and a public method `title`
 2.  Check for a public method within the base `post` class with a method `title`
