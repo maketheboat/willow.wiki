@@ -39,6 +39,8 @@ WordPress actions might return data, such as loading assets, Willow facilitates 
 
 The group context was designed to work with [ACF](advancedcustomfields.com) groups, returning data in the correct format for rendering single fields and repeater fields, but this functionality is only available if the [Q Plugin](https://github.com/qstudio/q) is also installed and active:
 
+Group fields used along-side JSON formatted ACF configuration settings make for an extremely powerful and portable toolset for development - the ACF classes in Q mean that little to zero additional data controllers are required between adding fields and rendering data in templates.
+
 ```
 <div class='col-12 card-columns'>
 	{~ group~frontpage_feature {+ [a] 
