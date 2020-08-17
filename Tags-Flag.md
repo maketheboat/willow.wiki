@@ -1,7 +1,3 @@
-@todo
-
-`[ flag ]`
-
 Technically, flags are not tags, they are special commands which affect how the data is retrieved, formatted and displayed - essentially they are filters.
 
 Currently, Willow only supports 4 flags, which are identified by placing a single letter, or group of single letters inside a matching pair of square brackets, the following examples show some of the possible placements and what effect they have:
