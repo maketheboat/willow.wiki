@@ -8,7 +8,7 @@ Willow has been designed to meet the needs of both front-end and back-end develo
 * Logic-less templates ensure clean separation of concerns, all logic lives in controllers
 * Limited access to PHP functions and variables provides better UI development experience
 * Portable and re-usable features via [template, array and file](https://github.com/qstudio/q-willow/wiki/Configuration) configuration
-* Built-in support for WordPress, Advanced Custom Fields, extensible and compatible with all other themes and plugins
+* Built-in support for WordPress, * [Advanced Custom Fields](advancedcustomfields.com), extensible and compatible with all other themes and plugins
 
 ## Written in PHP with WordPress as a dependency
 
@@ -53,4 +53,5 @@ Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Will
 
 ## Notes
 
-[Q Studio's](http://qstudio.us/) normal workflow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
+* [Q Studio's](http://qstudio.us/) normal workflow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
+* ACF lookups require the [Q Plugin](https://github.com/qstudio/q) to be installed and active.
