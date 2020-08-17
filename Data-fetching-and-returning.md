@@ -109,6 +109,65 @@ If no matching context/task pair is found, no data will be returned and the part
 
 _The location of the partial file is important due to how the configuration lookups work - [read more](https://github.com/qstudio/q-willow/wiki/File-Structure)_ 
 
+### Dot Notation
+
+When data returned from a context/task includes arrays of arrays, variables  can be accessed directly using dot notation - take the following example which returns both all the commits and also the latest commit version from an ACF group called `work_commit`
+
+This Willow is stored in it's own configuration file, located at `library/view/context/parent/group/group~work_commit.willow`
+
+```
+<span class="ml-1">
+	<a 
+		class="p-1 p-sm-2 btn btn-primary" 
+		href="#commits" 
+		data-modal-toggle='modal' 
+		data-modal-size="modal-lg" 
+		data-modal-title='Commit History' 
+		data-modal-body="<table class='table'><thead><tr><th scope='col'>Release</th><th scope='col'>Details</th></tr></thead><tbody>{@ {: work_commit :} <tr><td>{{ work_commit_version }}</td><td>{{ [e] work_commit_message }}</td></tr> @}</tbody></table>" data-modal-target='#q_modal'>
+			Version: {{ work_commit.0.work_commit_version }}
+	</a>
+</span> 
+```
+
+The Willow is called simply from the template using the following tag:
+
+`{~ group~work_commit ~}`
+
+Note that the latest version is available via `Version: {{ work_commit.0.work_commit_version }}`
+
+Another example, again pulling data from ACF - this time from a field group called `frontpage_work`
+
+configuration sits in its own file at `library/view/context/parent/group/group~frontpage_work.willow`
+
+```
+<h5 class="row"><div class="col-12 my-3 ml-3">{{ frontpage_work_title }}</div></h5>
+
+<div class="card mb-3">
+	<a href="{{ frontpage_work_top.post_permalink }}">
+		<img class="fit card-img-top lazy" style="max-height: 200px" src="" 
+			data-src="{{ frontpage_work_top.src {+ [a] config->handle = square-sm +} }}" />
+	</a>
+	<div class="card-body">
+		<h5 class="card-title">
+			<a href="{{ frontpage_work_top.post_permalink }}">
+				{{ frontpage_work_top.post_title }}
+			</a>
+		</h5>
+		<p class="card-text">frontpage_work_top.post_excerpt</p>
+		<span class="badge badge-pill badge-primary ml-1">
+			{{ frontpage_work_top.category_name }}
+		</span>
+	</div>
+</div>
+```
+
+The Willow is called from the template using:
+
+`{~ group~frontpage_work ~}
+
+One of the fields defined in the field group is called `frontpage_work_top` and is defined as a `Post Object` - the data formatter in Q has converted the 
+returned Object into a dot notated array, with each field value available at `frontpage_work_top.post_excerpt` or `frontpage_work_top.post_title` - these can then be used directly as Willow variables - such as `{{ frontpage_work_top.post_excerpt }}`
+
 ### Context Extension
 
 Most Willow contexts include only one task, a getter which looks for a matching context/task ( class::method ) in the Q plugin - take the following example:
