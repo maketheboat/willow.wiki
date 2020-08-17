@@ -1,6 +1,6 @@
 # Willow ~ A logic-less template engine built for WordPress.
 
-Willow has been designed to meet the needs of both front-end and back-end developers by providing a small, yet powerful set of tags and tools to speed up template development and prototype iteration, and is heavily influenced by [Mustache](https://github.com/bobthecow/mustache.php/wiki).
+Willow has been designed to meet the needs of both front-end and back-end developers by providing a small, yet powerful set of tags and tools to speed up template development and prototype iteration, and is influenced by other template engines, most notably [Mustache](https://github.com/bobthecow/mustache.php/wiki).
 
 ## Key Features:
 
