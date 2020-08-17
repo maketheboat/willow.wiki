@@ -1,6 +1,12 @@
-The location and structure of certain files are very important to how Willow works, so understand the lookup process is equally important.
+The location and structure of certain files are very important to how Willow works, so understanding the lookup process is equally important.
+
+Data is gathered greedily, but merged logically - Willow out-of-the-box will search for configuration settings within itself, with the Q plugin, a parent or child theme - in that order and will merge all collected data, prioritizing the later over the former, while trying to ensure that all required configuration are present - from the simple base model found in the file `library/view/context/global.php`
 
 @todo...
+
+### Parent / Child
+
+By default, 
 
 ### Extending lookup locations
 
