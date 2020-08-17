@@ -4,7 +4,7 @@ Data is gathered greedily, but merged logically - Willow out-of-the-box will sea
 
 ### Naming Conventions
 
-When a template calls a willow - for example `{~ post~title ~} - Willow will firstly read any configuration passed inside template arguments, and then try to locate any relevant configuration files - it looks in defined places, in a defined order, limiting it's search by the define `context` and `task` - in this case `post` + `title`
+When a template calls a willow - for example `{~ post~title ~}` - Willow will firstly read any configuration passed inside template arguments, and then try to locate any relevant configuration files - it looks in defined places, in a defined order, limiting it's search by the define `context` and `task` - in this case `post` + `title`
 
 Willow will search for configuration files globally, contextually and also based on context + task - searching defined locations in a set order:
 
