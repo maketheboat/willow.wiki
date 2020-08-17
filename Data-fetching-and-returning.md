@@ -87,9 +87,6 @@ The following example shows how to extend the ui context ( it would work for any
 
 namespace q\theme\context;
 
-// Q ##
-use q\core\helper as h;
-
 // willow ##
 use q\willow; // to extend ##
 
@@ -113,7 +110,6 @@ class ui {
 				'context' 	=> str_replace( __NAMESPACE__.'\\', '', __CLASS__ ), 
 				'class' 	=> __CLASS__,
 				'methods' 	=> $public_methods // public only 
-				// 'methods'	=> get_class_methods( __CLASS__ ) // all class methods ##
 			]);
 		}, 2 );
 
@@ -121,7 +117,7 @@ class ui {
 
 
 
-	/**
+    /**
      * Example extension method
      *
      * @param       Array       $args
@@ -130,9 +126,7 @@ class ui {
      */
     public static function hello( $args = null ) {
 
-		// return false;
-
-		// define key + value to render ##
+		// define key + values ##
 		return 
 			[ 
 				'data' => [ // 
