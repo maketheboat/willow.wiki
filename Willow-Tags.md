@@ -28,7 +28,7 @@ Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Tags-Will
 
 Example:
 
-`{~ ui~hello {+ <div>Willow says {{ [e] unescaped }}</div> +} ~}`
+`{~ ui~hello {+ <div>Willow says {{ [e] hello }}</div> +} ~}`
 
 This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( ui::hello() ) and apply `htmlentities()` escaping via the [e] flag to the variable data: 
 
