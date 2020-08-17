@@ -19,4 +19,6 @@ Which would render in the template
 You sent me a message
 ```
 
+### Notes:
+
 All PHP values are sanitized by the WordPress function [sanitize_text_field()](https://developer.wordpress.org/reference/functions/sanitize_text_field/) before being returned to the template for rendering. 
