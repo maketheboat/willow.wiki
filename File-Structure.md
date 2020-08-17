@@ -2,8 +2,6 @@ The location and structure of certain files are very important to how Willow wor
 
 Data is gathered greedily, but merged logically - Willow out-of-the-box will search for configuration settings within itself, with the Q plugin, a parent or child theme - in that order and will merge all collected data, prioritizing the later over the former, while trying to ensure that all required configuration are present - from the simple base model found in the file `library/view/context/global.php`
 
-@todo...
-
 ### Parent / Child
 
 By default, child theme data is loaded over parent, following the standard priority of both Willow and WordPress - however, it is also possible to carry both child and parent theme data inside the parent theme ( useful in cases where the parent theme acts as a reusable template ) by adding the following file structure to the parent theme:
