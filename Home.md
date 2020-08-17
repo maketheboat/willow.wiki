@@ -28,7 +28,7 @@ All Willow tags include a matching opening and closing pair, starting and ending
 
 This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( ui::hello() ) and wrap the return data in simple html: 
 
-```
+```php
 class ui {
 
 	public static function hello( $args = null ) {
