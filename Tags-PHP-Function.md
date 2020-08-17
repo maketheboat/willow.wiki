@@ -20,4 +20,30 @@ This would update the original template in the buffer map to something like the 
 {~ group~user_dashboard_featured {+ [a] config = post: 6 +} ~}
 ```
 
-In this case, this is useful for a Willow which is shared over multiple templates, but which require the ACF lookup to be run from a specific post ID 
+In this case, this is useful for a Willow which is shared over multiple templates, but which require the ACF lookup to be run from a specific post ID.
+
+Here are a few more examples, showing how PHP Functions can be used inside Willow templates:
+
+Call an unregistered public PHP class::method, passing an array of data - the [r] flag forces the returned data to render in the output:
+```
+<div class="col-12">scope_test_internal: {% [r] \q\theme\context::scope_test_internal{+ [a] a->b = sm:medium, lg:large +} %}</div>
+```
+
+Call a global PHP Funtion, passing a string, which is rendered as part of the returned data, thanks to the [r] flag:
+```
+<div class="col-12">scope_test_external: {% [r] scope_test_external{+ "just a string" +} %}</div>
+```
+
+Load an option from WordPress, passing a string argument:
+```
+<div class="col-12">get_site_option->page_on_front: {% [r] get_site_option{+ page_on_front +} %}</div>
+```
+
+Call the WordPress get_the_title() function, passing an integer value:
+```
+<h4 class="col-12">get_the_title(): {% [r] get_the_title{+ 6 +} %}</h4>
+```
+
+### Notes
+
+* Willows are designed to replace PHP functions, but this is not realistic in all use-cases, however, we should
