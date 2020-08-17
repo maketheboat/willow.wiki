@@ -15,5 +15,7 @@ Here are 3 possible variants of the passed configation:
 * ```config->default = all: "<p class='ml-3'>No members here, yet...</p>"```
 
 The first example above replaces the key "one" in the returned data array - if it exists and is empty - with the default value.
+
 The second example above replaces the keys "one" and "two" in the returned data array - if they exists and are empty - with the default value.
-The first example above replaces all keys in the returned data array - if they exists and is empty - with the default value, this is most useful for [loops](https://github.com/qstudio/q-willow/wiki/Tags-Loop) which return empty data arrays.
+
+The final example above replaces all keys in the returned data array - if they exists and is empty - with the default value, this is most useful for [loops](https://github.com/qstudio/q-willow/wiki/Tags-Loop) which return empty data arrays.
