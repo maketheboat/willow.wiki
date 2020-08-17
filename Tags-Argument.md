@@ -43,3 +43,27 @@ Here are a few examples to demonstrate how this works:
 will render `<div class='col-12'>Somehow, <strong>This Worked</strong> too :)</div>`
 
 `{~ ui~example {+ {{ bad }} +} ~}` will render nothing, as the variable key name does not match
+
+The names of the keys in the returned array determine the variable name to define in the templates for rendering, take the following returned array example:
+
+```
+array(
+    'one' => 'I am one',
+    'two' => 'I am two',
+    'three' => 'I am too.. or three?'
+)
+``` 
+
+This would make available 3 variables within the scope of the current Willow `one`, `two` and `three`
+
+### Configuration
+
+It is also possible to pass simple or complete configuration options from a Willow to the connected class::method, take the following complex example:
+
+```
+{~ group~user_dashboard_featured {+ [a] config = post: {% [r] \q\get\query::post_id_by_title{+ dashboard +} %} +} ~}
+```
+
+This Willow calls the `group` context and ask ACF to return data from the field group `user_dashboard_featured`, while also passing an array of configuration data, including the return value of a [PHP Function](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Function).
+
+It is possible to pass complex configuration options, but the caveat should be that this comes at the cost of readability, and as we want to provide a tool that is comfortable for UI Developers, it would be good to limit the complexity of passed configuration, where possible. 
