@@ -89,3 +89,9 @@ In the following example, we are enabling debugging for the called Willow:
 	config->post = {% [r] get_site_option{+ page_on_front +} %} 
 +} ~}
 ```
+
+The result of this configuration setting will be to include a new key `frontpage_work` in the debug output, which will include all recorded events in the processing of the function data and output.
+
+### Notes:
+
+* Many aspects of how the debugging process works can be controlled via filters, from the file location to the default log keys to include - in order to understand better how this works, please via the [code](https://github.com/qstudio/q-willow/blob/master/library/core/log.php)
