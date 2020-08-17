@@ -68,7 +68,20 @@ library/view/context/parent/partial/**partial~search_trigger.willow**
 
 ```
 
-_The location of the file is important due to how the configuration lookups work - [read more](/)_ 
+When you call a [Partial](https://github.com/qstudio/q-willow/wiki/Tags-Partial), Willow simply looks for a matching stored configuration file and returns the data, as shown below:
+
+file: q-willow/library/context/partial.php
+```
+public static function get( $args = null ) {
+
+	return core\config::get([ 'context' => $args['context'], 'task' => $args['task'] ]);
+
+}
+```
+
+If not matching context/task pair is found, no data will be returned and the partial will render nothing, being removed from the template by the parser cleanup process.
+
+_The location of the partial file is important due to how the configuration lookups work - [read more](/)_ 
 
 ### Context Extension
 
