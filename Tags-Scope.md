@@ -1,4 +1,6 @@
-Scope tags define the data element from a returned data array to loop over and are used in the following format:
+Scope tags define the data element from a returned data array to increment over and are currently only used inside [Loop Tags](https://github.com/qstudio/q-willow/wiki/Tags-Loop)
+
+Scope tags use the following format:
 
 ```
 {: scope :}
@@ -23,5 +25,6 @@ Here is an example, from a user system, which runs a request to Advanced Custom 
 	+} ~}
 </div>
 ```
+### Notes:
 
-_* group context requires the Q plugin to automatically run ACF lookups_
+* group context requires the [Q Plugin](https://github.com/qstudio/q) to automatically run ACF lookups
