@@ -8,7 +8,7 @@ However, it is possible to stipulate default data to render, either globally, or
 
 Willow will try to locate and return data from the user::member_connections class method, if the data returns correctly formatted, the default value is ignored. However, if the data is empty of mal-formed, the default value is used to replace single or all fields - which is determined by the values passed in the configuration array.
 
-Here are 3 possible variants of the passed configation:
+Here are 3 possible variants of the passed configuration:
 
 * ```config->default = one: "<p class='ml-3'>No members here, yet...</p>"```
 * ```config->default = one: "<p class='ml-3'>No members here, yet...</p>" & two: "<p class='ml-3'>Oops, sorry</p>"```
