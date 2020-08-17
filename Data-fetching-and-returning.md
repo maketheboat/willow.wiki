@@ -21,7 +21,7 @@ Willow comes with the following "contexts", which can be extended via plugins, t
 
 There use in most cases is totally liberal, as such you can extend the ui context to return data related to taxonomies or wordpress - the available contexts are provided as a broad group of labels by which to group similar functions, rather than as rigid constraints.
 
-The exceptions to the above rule are the `action` and `partial` contexts which are designed for specific use-cases:
+The exceptions to the above rule are the `action`, `group` and `partial` contexts which are designed for specific use-cases:
 
 ### Action
 
@@ -34,6 +34,30 @@ Actions are also required to load in assets or to hook callbacks, as such they a
 ```
 
 WordPress actions might return data, such as loading assets, Willow allow this behaviour by wrapping the action callback in output buffering, capturing the returned data and adding it to the template in the defined spot where the action is called.
+
+### Group
+
+The group context was designed to work with [ACF](advancedcustomfields.com) groups, returning data in the correct format for rendering single fields and repeater fields, but this functionality is only available if the [Q Plugin](https://github.com/qstudio/q) is also installed and active:
+
+```
+<div class='col-12 card-columns'>
+	{~ group~frontpage_feature {+ [a] 
+		config = debug: false & 
+		markup = template: " 
+		{@ {: frontpage_feature :}
+		<div class='card'>
+			<div class='card-body'>
+				<h5 class='card-title'>{{ title }}</h5>
+				<p class='card-text'>{{ content }}</p>
+				<a href='{{ url }}' class='btn btn-primary'>More</a>
+			</div>
+		</div>
+		@}"
+	+} ~}
+</div>
+```
+
+The Group context can still be extended like any other context.
 
 ### Partial
 
