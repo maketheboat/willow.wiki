@@ -25,7 +25,7 @@ The exceptions to the above rule are the `action` and `partial` contexts which a
 
 ### Action
 
-WordPress [actions](https://codex.wordpress.org/Plugin_API/Action_Reference) are perhaps what make it such a popular and flexible tool ( it's certainly not because of its beautiful code! ), but they allow developers to change many aspects of how data stored in the database is retrieved and displayed.
+WordPress [actions](https://codex.wordpress.org/Plugin_API/Action_Reference) are perhaps what make it such a popular and flexible tool ( it's certainly not because of its beautiful code! ), as they allow developers to change many aspects of how data stored in the database is retrieved and displayed.
 
 Actions are also required to load in assets or to hook callbacks, as such they are a required part of templating - here is a simple example of how WIllow can be used to call the [wp_head](https://developer.wordpress.org/reference/hooks/wp_head/) action
 
