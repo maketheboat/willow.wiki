@@ -1,13 +1,15 @@
-Technically, flags are not tags, they are special commands which affect how the data is retrieved, formatted and displayed.
+Technically, flags are not tags, they are filters, which tell Willow how the data should be retrieved, formatted and displayed.
 
-Currently, Willow only supports 4 flags:
+Currently, Willow only supports 3 flags:
 
 * a -> indicates that configuration is passed in an array format
 * b -> tells Willow to attempt to buffer the function response data
-* e -> tells Willow to escape either single variables or the entire Willow response data
-* s -> tells Willow to strip_tags from either a single variable or the entire Willow response data
+* r -> return data in place of original tag, mostly used with {% PHP_function %} tags
 
 Flags are identified by placing a single letter, or group of single letters inside a matching pair of square brackets, the following examples show some of the possible placements and what effect they have:
+
+### Stringy Arrays - passing arrays of data as a flat string:
+
 
 ### Escape a single property of the returned data array:
 ```
