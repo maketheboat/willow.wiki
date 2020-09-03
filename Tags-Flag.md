@@ -8,28 +8,53 @@ Currently, Willow only supports 3 flags:
 
 Flags are identified by placing a single letter, or group of single letters inside a matching pair of square brackets, the following examples show some of the possible placements and what effect they have:
 
-### Stringy Arrays - passing arrays of data as a flat string:
+### Array
+The example below is the most common usage of flags - using the [a] Array flat to pass a string of configuration options to the defined Willow - also note the use of the [r] flag to pre-build data for the Willow query.
+```
+{~ group~frontpage_work {+ [a] config->post = {% [r] get_site_option{+ page_on_front +} %} +} ~}
+```
 
+### Return
+This example shows the [r] return flag being used to directly replace markup before Willows are run ( as flags are passed first )
+```
+<a href="{% [r] get_site_url %}" title="{% [r] get_bloginfo{+ "name" +} %}">
+    {% [r] get_bloginfo{+ "name" +} %}
+</a>
+```
+### Buffer
+
+This can be useful where you cannot control the process of the function being called, but not recommended, note that the flag is on the willow tag, not the variable:
+```
+{~ [b] ui~needs_buffering {+ <div>{{ variable }}</div> +} ~}
+```
+
+***
+
+# Filters
+
+Flags and Filters are connected concepts and use the same tag - [ filter ].
+
+However, filters are run after Willows are parsed, once the controllers have returned data and Willows have been compiled into HTML, they are used to post-process the data by changing format - here are some examples:
 
 ### Escape a single property of the returned data array:
 ```
-{~ ui~example {+ <div>{{ [e] needs-escaping }}</div> +} ~}
+{~ ui~example {+ <div>{{ [ escape:html ] needs-escaping }}</div> +} ~}
 ```
 
 ### Remove all html tags from a single property of the returned data array:
 ```
-{~ ui~example {+ <div>{{ [s] needs-escaping }}</div> +} ~}
+{~ ui~example {+ <div>{{ [ format:strip_tags ] needs-escaping }}</div> +} ~}
 ```
 
 ### Combine both above filters:
 ```
-{~ ui~example {+ <div>{{ [es] needs-escaping-and-stripping }}</div> +} ~}
+{~ ui~example {+ <div>{{ [ escape:html,format:strip_tags ] needs-escaping-and-stripping }}</div> +} ~}
 ```
 
 ### Escape entire willow response - this will include any markup:
 Note that escaping uses both `mb_convert_encoding` & `htmlentities` set to `ENT_QUOTES` - both use `UTF-8` encoding
 ```
-{~ [e] ui~escape {+ <div>{{ variable }}</div> +} ~}
+{~ [ escape:html ] ui~escape {+ <div>{{ variable }}</div> +} ~}
 ```
 
 ### Passing configuration in a string-formatted array:
@@ -37,18 +62,11 @@ Note that escaping uses both `mb_convert_encoding` & `htmlentities` set to `ENT_
 ```
 <div class='col-12'>Escaped Value is -> <strong>{~ ui~escaped {+
 	[a] markup = 
-		template: "{{ [e] escaped }}"
+		template: "{{ [ escape:html ] escaped }}"
 +} ~}</strong></div>
 ```
-
-### Buffer calling function
-
-This can be useful where you cannot control the process of the function being called, but not recommended, note that the flag is on the willow tag, not the variable:
-```
-{~ [b] ui~needs_buffering {+ <div>{{ variable }}</div> +} ~}
-```
-
 ### Notes:
 
 * Filters are collected as data is buffered in and applied before tags are replaced with data.
-* Currently, it is not possible to extend the available filters, but this is a simple task that will be added in a future release - however, flags should be seen as a "work-around" rather than a preferred process, used to control the process and format of data where developers cannot or should not alter the called function, such as in the case of working with core WordPress functions or 3rd party plugins which echo data etc.
+* Filters can be extended via the `q/willow/filters` WordPress filter, which is run once when the first variable is filtered.
+* Variables are filtered first, then then entire tag is filtered by any global filters defined.
