@@ -6,21 +6,15 @@ Data is gathered greedily, but merged logically - Willow out-of-the-box will sea
 
 When a template calls a willow - for example `{~ post~title ~}` Willow will look for configuration settings in the following locations, in the following order:
 
-* `wp-content/theme/child/library/view/context/child/post/post~title.php`
-* `wp-content/theme/child/library/view/context/child/post/post.php`
-* `wp-content/theme/child/library/view/context/global.php`
-* `wp-content/theme/child/library/view/context/parent/post/post~title.php`
-* `wp-content/theme/child/library/view/context/parent/post/post.php`
-* `wp-content/theme/child/library/view/context/global.php`
-* `wp-content/plugin/EXTENDED_PLUGIN/library/view/context/post/post~title.php`
-* `wp-content/plugin/EXTENDED_PLUGIN/library/view/context/post/post.php`
-* `wp-content/plugin/EXTENDED_PLUGIN/library/view/context/global.php`
-* `wp-content/plugin/Q/library/view/context/post/post~title.php`
-* `wp-content/plugin/Q/library/view/context/post/post.php`
-* `wp-content/plugin/Q/library/view/context/global.php`
-* `wp-content/plugin/q-willow/library/view/context/post/post~title.php`
-* `wp-content/plugin/q-willow/library/view/context/post/post.php`
-* `wp-content/plugin/q-willow/library/view/context/global.php`
+* `wp-content/theme/child/library/willow/post/post~title.php`
+* `wp-content/theme/child/library/willow/post/post.php`
+* `wp-content/theme/child/library/willow/global.php`
+* `wp-content/theme/child/library/willow/post/post~title.php`
+* `wp-content/theme/child/library/willow/post/post.php`
+* `wp-content/theme/child/library/willow/global.php`
+* `wp-content/plugin/EXTENDED_PLUGIN/library/willow/post~title.php`
+* `wp-content/plugin/EXTENDED_PLUGIN/library/willow/post.php`
+* `wp-content/plugin/EXTENDED_PLUGIN/library/willow/global.php`
 
 Each time a file is successfully found, its data is gathered and merged into a single data array
 
@@ -60,26 +54,34 @@ This set-up may not work for many, nor make sense to all, but used correctly, it
 As Willow contexts can be extended, it is also required to allow plugins to extend the configuration lookup locations, this can be achieved by adding the `lookup` parameters to the context extension callback, as shown in the following example:
 
 ```php
-public static function __run() {
+$ui = new ui();
+$ui->hooks();
+
+class ui {
 	
-	// check for willow ##
-	if( ! class_exists( 'q_willow' ) ){ return false; }
+	function __construct(){}
 
-	$class = new \ReflectionClass( __CLASS__ );
-	$methods = $class->getMethods( \ReflectionMethod::IS_PUBLIC );
-	foreach( $methods as $key ){ $public_methods[] = $key->name; } // match format returned by get_class_methods() ##
+	function hooks() {
 
-	// register new class methods ##
-	\add_action( 'after_setup_theme', function() use ( $public_methods ) {
-		\q\willow\context\extend::register([ 
-			'context' 	=> 'user',#str_replace( __NAMESPACE__.'\\', '', __CLASS__ ), 
-			'lookup'	=> \q_user::get_plugin_path( 'library/view/context/' ), // allow for extended .willow lookups ##
-			'class' 	=> __CLASS__,
-			'methods' 	=> $public_methods // public only 
+		\add_action( 'init', [ $this, 'willow' ], 10 );
+
+	}
+
+	function willow(){
+
+		if ( ! function_exists( 'willow' ) ) { return false; } 
+
+		// register extension ##
+		willow()->extend->register([
+			'context' 	=> str_replace( __NAMESPACE__.'\\', '', __CLASS__ ), 
+			'class' 	=> 'q\theme\child\context\navigation', // force context class ##
+                        'lookup'	=> \q_user::get_plugin_path( 'library/willow/' ), // allow for extended .willow lookups ##
+			'methods' 	=> 'public' // public only -- default ##
 		]);
-	}, 2 );
+
+	}
 
 }
 ```
 
-In this example, we are telling Willow to also look in the path `wp-content/plugin/q-user/library/view/context/` when running checks for willow configuration files.
+In this example, we are telling Willow to also look in the path `wp-content/plugin/q-user/library/willow/` when running checks for willow configuration files.
