@@ -10,7 +10,7 @@ Here is an example, from a user system, which runs a request to Advanced Custom 
 
 ```
 <div class='col-12 card-columns'>
-	{~ group~frontpage_feature {+ [a] 
+	{~ group~frontpage_feature {+ [array] 
 		config = debug: false & 
 		markup = template: " 
 		{@ {: frontpage_feature :}
@@ -25,6 +25,3 @@ Here is an example, from a user system, which runs a request to Advanced Custom 
 	+} ~}
 </div>
 ```
-### Notes:
-
-* group context requires the [Q Plugin](https://github.com/qstudio/q) to automatically run ACF lookups
