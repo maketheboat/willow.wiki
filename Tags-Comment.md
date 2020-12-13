@@ -11,7 +11,7 @@ Willow Comments use the following format:
 HTML comments renderer inline in the output HTML document
 
 ```
-{! [h] This is an HTML comment !}
+{! [html] This is an HTML comment !}
 ```
 
 Returns:
@@ -25,7 +25,7 @@ Returns:
 PHP comments are printed to the PHP debug log, if certain [debugging settings](https://github.com/qstudio/q-willow/wiki/Debugging-And-Logging) conditions are met, if not, they are discarded and removed from the output HTML
 
 ```
-{! [p] This is a PHP comment !}
+{! [php] This is a PHP comment !}
 ```
 
 Returns nothing 
@@ -45,7 +45,7 @@ Returns nothing
 Comments can also be used with multiple flags, the following example would both render an HTML comment and also write to the PHP log file:
 
 ```
-{! [hp] This is an HTML and PHP comment !}
+{! [html, php] This is an HTML and PHP comment !}
 ```
 
 Returns:
