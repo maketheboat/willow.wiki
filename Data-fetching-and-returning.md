@@ -184,6 +184,8 @@ This Willow will hit the `post` context and look for a task `title`, the process
 The following example shows how to extend the ui context ( it would work for any other context )
 
 ```php
+<?php
+
 $ui = new ui();
 $ui->hooks();
 
@@ -226,6 +228,8 @@ class ui {
 	}
 
 }
+
+?>
 ```
 
 This can be rendered from the template using 
@@ -233,7 +237,7 @@ This can be rendered from the template using
 {~ ui~hello ~}
 ``` 
 
-With the configuration in a willow file located at `library/view/context/parent/ui/ui~hello.willow`
+With the configuration in a willow file located at `library/willow/ui~hello.willow`
 
 ```
 {@ {: data :}
