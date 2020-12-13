@@ -6,12 +6,12 @@ Willows can be run without passing arguments, if they collect their [configurati
 
 ```
 <div class='col-12'>Escaped Value is -> <strong>{~ ui~escaped {+
-	[a] markup = 
-		template: "{{ [e] escaped }}"
+	[array] markup = 
+		template: "{{ [esc_html] escaped }}"
 +} ~}</strong></div>
 ```
 
-This Willow calls the ui::escaped class method and passes the markup->template to wrap around the returned data value - while also defining that the value of the `escaped` key should be escaped - via the [e] escape flag. 
+This Willow calls the ui->escaped() class method and passes the markup->template to wrap around the returned data value - while also defining that the value of the `escaped` key should be escaped - via the [e] escape flag. 
 
 ### Markup
 
@@ -35,7 +35,7 @@ Here are a few examples to demonstrate how this works:
 
 ```
 <div class='col-12'>Somehow, <strong>{~ ui~example {+
-	[a] markup = 
+	[array] markup = 
 		template: "{{ example }}"
 +} ~}</strong> too :)</div>
 ```
@@ -61,7 +61,7 @@ This would make available 3 variables within the scope of the current Willow `on
 It is also possible to pass simple or complete configuration options from a Willow to the connected class::method, take the following complex example:
 
 ```
-{~ group~user_dashboard_featured {+ [a] config = post: {% [r] \q\get\query::post_id_by_title{+ dashboard +} %} +} ~}
+{~ group~user_dashboard_featured {+ [array] config = post: {% [return] w__post_id_by_slug{+ dashboard +} %} +} ~}
 ```
 
 This Willow calls the `group` context and ask ACF to return data from the field group `user_dashboard_featured`, while also passing an array of configuration data, including the return value of a [PHP Function](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Function).
