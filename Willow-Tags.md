@@ -1,8 +1,6 @@
 All Willow tags include a matching opening and closing pair, starting and ending with a curly bracket and one other internal character, as follows:
 
-
 ***
-
 
 `{~ ui~willow ~}`
 
@@ -61,12 +59,6 @@ Scopes define the specific data array key to iterate over, inside Loop Tags - Re
 `{% php_function %}`
 
 PHP Functions can be called directly from within Willow templates - Read more about [PHP Function Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Function)
-
-***
-
-`{# php_variable #}`
-
-PHP Varaible are poorly supported, and tabled for removal - Read more about [PHP Variable Tags](https://github.com/qstudio/q-willow/wiki/Tags-PHP-Variable)
 
 ***
 
