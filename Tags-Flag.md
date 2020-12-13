@@ -1,10 +1,13 @@
 Technically, flags are not tags, they are filters, which tell Willow how the data should be retrieved, formatted and displayed.
 
-Currently, Willow only supports 3 flags:
+Currently, Willow only supports 6 flags:
 
-* a -> indicates that configuration is passed in an array format
-* b -> tells Willow to attempt to buffer the function response data
-* r -> return data in place of original tag, mostly used with {% PHP_function %} tags
+* array -> indicates that configuration is passed in an array format
+* buffer -> tells Willow to attempt to buffer the function response data
+* return -> return data in place of original tag, mostly used with {% PHP_function %} tags
+* debug -> used to enable debugging for one specific Willow {~ class~method ~}
+* html -> used in comment tags to display an html comment
+* php -> used in comment tags to write a php comment
 
 Flags are identified by placing a single letter, or group of single letters inside a matching pair of square brackets, the following examples show some of the possible placements and what effect they have:
 
