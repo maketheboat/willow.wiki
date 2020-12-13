@@ -1,6 +1,6 @@
 The location and structure of certain files are very important to how Willow works, so understanding the lookup process is equally important.
 
-Data is gathered greedily, but merged logically - Willow out-of-the-box will search for configuration settings within itself, within a parent or child theme - in that order and will merge all collected data, prioritizing the later over the former, while trying to ensure that all required configuration settings are present - from the simple base model found in the file `library/willow/global.php` [View](https://github.com/qstudio/q-willow/blob/master/library/view/context/global.php)
+Data is gathered greedily, but merged logically - Willow out-of-the-box will search for configuration settings within itself, within a parent or child theme - in that order and will merge all collected data, prioritizing the later over the former, while trying to ensure that all required configuration settings are present - from the simple base model found in the file `library/willow/global.php` [View](https://github.com/qstudio/willow/blob/master/library/willow/global.php)
 
 ### Naming Conventions
 
