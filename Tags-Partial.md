@@ -4,7 +4,7 @@ Partial tags are perhaps the simplest WIllow tag to understand and use, as they 
 {> partial <}
 ```
 
-Partials are simply re-usable collections of html or javascript, such as a button or a call to action, they cannot contain other tags and are not parsed by Willow before being rendered.
+Partials are simply re-usable collections of html or javascript, such as a button or a call to action, they can contain other tags and are parsed by Willow before being rendered.
 
 Partials are stored as text files with a .willow extension - here is an example from one of our Q Themes:
 
@@ -12,7 +12,7 @@ Partials are stored as text files with a .willow extension - here is an example 
 {> search_trigger <}
 ```
 
-library/view/context/parent/partial/**partial~search_trigger.willow**
+library/willow/partial/**partial~search_trigger.willow**
 
 ```html
 <div class="row ml-0">
@@ -39,9 +39,9 @@ When you call a [Partial](https://github.com/qstudio/q-willow/wiki/Tags-Partial)
 
 file: q-willow/library/context/partial.php
 ```
-public static function get( $args = null ) {
+function get( $args = null ) {
 
-	return core\config::get([ 'context' => $args['context'], 'task' => $args['task'] ]);
+	return $config->get([ 'context' => $args['context'], 'task' => $args['task'] ]);
 
 }
 ```
