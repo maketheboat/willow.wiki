@@ -29,7 +29,7 @@ In many cases, configuration starts in templates and then as it grows, becomes m
 
 Willow loads context files, based on tags found in the current template - how these files are loaded and their contents merged forms the basis of the file-based configuration system and is important to understand.
 
-The only configuration file shipped with Willow is located at `library/view/context/global.php` - this includes top level settings, as follows:
+The only configuration file shipped with Willow is located at `library/willow/global.php` - this includes top level settings, as follows:
 
 ```
 // return an array ##
@@ -55,8 +55,6 @@ Configuration files are loaded in order as follows:
 1. Child Theme ( if any and active )
 2. Parent Theme ( if any and active - if not using child<>parent pair, this will be the current active theme )
 3. Extensions ( configuration loaded via extended contexts who have defined a [lookup](https://github.com/qstudio/q-willow/wiki/Configuration) value )
-4. Plugin ( in the current set-up, this is the Q plugin, if active )
-5. Willow - currently, only the global.php configuration file is shipped with Willow
 
 Configuration is loaded in a contextual sense, based on tags parsed from the current template - debugging options control if this is stored in the wp_options table of the application database, as a transient - or pulled directly from the files ( which is presumably slower, but more direct for debugging purposes, as it avoid any caching ).
 
