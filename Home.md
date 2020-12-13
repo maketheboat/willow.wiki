@@ -26,12 +26,12 @@ All Willow tags include a matching opening and closing pair, starting and ending
 {~ ui~hello {+ Willow says {{ hello }} +} ~}
 ```
 
-This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( ui::hello() ) and wrap the return data in simple html: 
+This tag call tries to find the **ui** ( context ) **hello** ( task ) method ( ui->hello() ) and wrap the return data in simple html: 
 
 ```php
 class ui {
 
-	public static function hello( $args = null ) {
+	function hello( $args = null ) {
 
 		// define key + value to render ##
 		return [
@@ -50,8 +50,3 @@ class ui {
 ```
 
 Read more about [Willow Tags](https://github.com/qstudio/q-willow/wiki/Willow-Tags)
-
-## Notes
-
-* [Q Studio's](http://qstudio.us/) normal workflow, sees Willow used as one part of a "trilogy" of key tools - the other 2 being the main [Q Plugin](https://github.com/qstudio/q) and a parent / child theme combo built specifically to work with both Q and Willow - we will also publicly release parts of these other tools in the near future.
-* ACF lookups require the [Q Plugin](https://github.com/qstudio/q) to be installed and active.
