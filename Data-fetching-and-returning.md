@@ -63,7 +63,7 @@ The Group context can still be extended like any other context.
 
 ### Partial
 
-[Partials](https://github.com/qstudio/q-willow/wiki/Tags-Partial) are simply re-usable collections of html, JS or text, such as a button or a call to action, they cannot contain other Willow tags and are not parsed by Willow before being rendered.
+[Partials](https://github.com/qstudio/q-willow/wiki/Tags-Partial) are simply re-usable collections of html, JS or text, such as a button or a call to action, they can also contain other Willow tags and are parsed by Willow before being rendered.
 
 Partials are stored as text files with a .willow extension - here is an example from one of our Q Themes:
 
@@ -98,9 +98,9 @@ When you call a [Partial](https://github.com/qstudio/q-willow/wiki/Tags-Partial)
 
 file: q-willow/library/context/partial.php
 ```
-public static function get( $args = null ) {
+function get( $args = null ) {
 
-	return core\config::get([ 'context' => $args['context'], 'task' => $args['task'] ]);
+	return $config->get([ 'context' => $args['context'], 'task' => $args['task'] ]);
 
 }
 ```
@@ -137,7 +137,7 @@ Note that the latest version is available via `Version: {{ work_commit.0.work_co
 
 Another example, again pulling data from ACF - this time from a field group called `frontpage_work`
 
-configuration sits in its own file at `library/view/context/parent/group/group~frontpage_work.willow`
+configuration sits in its own file at `library/willow/group/group~frontpage_work.willow`
 
 ```
 <h5 class="row"><div class="col-12 my-3 ml-3">{{ frontpage_work_title }}</div></h5>
@@ -169,7 +169,7 @@ One of the fields defined in the field group is named `frontpage_work_top` and i
 
 ### Context Extension
 
-Most Willow contexts include only one task, a getter which looks for a matching context/task ( class::method ) in the Q plugin - take the following example:
+Most Willow contexts include only one task, a getter which looks for a matching context/task ( class->method )- take the following example:
 
 ```
 {~ post~title ~}
@@ -179,71 +179,52 @@ This Willow will hit the `post` context and look for a task `title`, the process
 
 1.  Check for a registered extension, with a class `post` and a public method `title`
 2.  Check for a public method within the base `post` class with a method `title`
-3.  Check for a matching getter method in the Q plugin i.e. `method_exists( '\q\get\post', $method )`
+3.  Check for a matching getter method in Willow i.e. `method_exists( '\willow\get\post', $method )`
 
 The following example shows how to extend the ui context ( it would work for any other context )
 
 ```php
-<?php
-
-namespace q\theme\context;
-
-// willow ##
-use q\willow; // to extend ##
-
-// register class to render ##
-\q\theme\context\ui::run();
+$ui = new ui();
+$ui->hooks();
 
 class ui {
+	
+	function __construct(){}
 
-	public static function run( $args = null ) {
+	function hooks() {
 
-		// check for willow ##
-		if( ! class_exists( 'q_willow' ) ){ return false; }
-
-		$class = new \ReflectionClass( __CLASS__ );
-		$methods = $class->getMethods( \ReflectionMethod::IS_PUBLIC );
-		foreach( $methods as $key ){ $public_methods[] = $key->name; } // match format returned by get_class_methods() ##
-
-		// register new class methods ##
-		\add_action( 'after_setup_theme', function() use ( $public_methods ) {
-			willow\context\extend::register([ 
-				'context' 	=> str_replace( __NAMESPACE__.'\\', '', __CLASS__ ), 
-				'class' 	=> __CLASS__,
-				'methods' 	=> $public_methods // public only 
-			]);
-		}, 2 );
+		\add_action( 'init', [ $this, 'willow' ], 10 );
 
 	}
 
+	function willow(){
 
+		if ( ! function_exists( 'willow' ) ) { return false; } 
 
-    /**
-     * Example extension method
-     *
-     * @param       Array       $args
-     * @since       4.1.0
-     * @return      Array
-     */
-    public static function hello( $args = null ) {
-
-		// define key + values ##
-		return 
-			[ 
-				'data' => [ // 
-					'0' => [
-						'who' 	=> 'You',
-						'time' 	=> rand(),
-					],
-					'1' => [
-						'who' 	=> 'Me',
-						'time' 	=> rand(),
-					]
-				]
-			]
-		;
+		// register extension ##
+		willow()->extend->register([
+			'context' 	=> str_replace( __NAMESPACE__.'\\', '', __CLASS__ ), 
+			'class' 	=> 'q\theme\child\context\navigation', // force context class ##
+			'methods' 	=> 'public' // public only -- default ##
+		]);
 
 	}
+
+	function hello( $args = null ){
+
+		return [
+			0 => [ 
+				'who' => 'Me',
+				'time' => 'Now'
+			],
+			1 => [ 
+				'who' => 'You',
+				'time' => 'Then'
+			],
+		];
+
+	}
+
 }
 ```
 
