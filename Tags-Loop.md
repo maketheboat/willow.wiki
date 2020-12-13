@@ -12,7 +12,7 @@ Here is an example, from a user system, which runs a request to Advanced Custom 
 
 ```
 <div class='col-12 card-columns'>
-	{~ group~frontpage_feature {+ [a] 
+	{~ group~frontpage_feature {+ [array] 
 		config = debug: false & 
 		markup = template: " 
 		{@ {: frontpage_feature :}
@@ -29,6 +29,4 @@ Here is an example, from a user system, which runs a request to Advanced Custom 
 ```
 ### Notes:
 
-* group context requires the [Q Plugin](https://github.com/qstudio/q) to automatically run ACF lookups
-* Loop tags without a scope tag will render nothing
 * Wrapping markup in double quotes will stop the argument parser from removing whitespaces, preserving markup correctly for rendering
